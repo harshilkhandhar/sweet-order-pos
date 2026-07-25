@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Kaju Katri (Varakh Vagar)",
+    "price250": 190,
+    "price500": 380
+  },
+  {
+    "name": "Kaju Katri (Varakh Vali)",
+    "price250": 210,
+    "price500": 410
+  },
+  {
+    "name": "Kesar Katri (Varakh Vagar)",
+    "price250": 210,
+    "price500": 410
+  },
+  {
+    "name": "Kaju Pista Roll",
+    "price250": 230,
+    "price500": 450
+  },
+  {
+    "name": "Kaju Anjeer Roll",
+    "price250": 230,
+    "price500": 450
+  },
+  {
+    "name": "Kaju Casatta",
+    "price250": 230,
+    "price500": 450
+  },
+  {
+    "name": "Test New",
+    "price250": 300,
+    "price500": 600
+  }
+]
